@@ -1,0 +1,132 @@
+/* 960 grid system (simplified) - container is 960px, 12 columns */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #f4efe6;
+  color: #23414d;
+}
+
+.container_12 {
+  width: 960px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.grid_4, .grid_6, .grid_8, .grid_12 {
+  float: left;
+  margin: 0 10px 20px 10px;
+}
+
+.grid_4  { width: 300px; }
+.grid_6  { width: 460px; }
+.grid_8  { width: 620px; }
+.grid_12 { width: 940px; }
+
+.alpha { margin-left: 0; }
+.omega { margin-right: 0; }
+
+/* Complementary palette: ocean blue + terracotta orange */
+header.grid_12 {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+header img {
+  width: 100%;
+  display: block;
+}
+
+header .title-band {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(20, 60, 75, 0.75);
+  color: #f4efe6;
+  padding: 20px;
+  text-align: center;
+}
+
+header .title-band h1 {
+  margin: 0;
+  letter-spacing: 4px;
+  font-size: 40px;
+}
+
+header .title-band p {
+  margin: 5px 0 0 0;
+  color: #e08e45;
+  font-weight: bold;
+}
+
+.photo-box {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  background-color: white;
+}
+
+.photo-box img {
+  width: 100%;
+  display: block;
+}
+
+.photo-box .caption {
+  padding: 8px 12px;
+  background-color: #23414d;
+  color: #f4efe6;
+  text-align: center;
+  font-size: 14px;
+}
+
+article.grid_8 {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  padding: 20px;
+}
+
+article h2 {
+  color: #e08e45;
+  margin-top: 0;
+}
+
+aside.grid_4 {
+  background-color: #23414d;
+  color: #f4efe6;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  padding: 20px;
+}
+
+aside h3 {
+  color: #e08e45;
+  margin-top: 0;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+}
+
+aside ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(244,239,230,0.2);
+}
+
+footer.grid_12 {
+  background-color: #e08e45;
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  padding: 12px;
+  font-size: 14px;
+}
